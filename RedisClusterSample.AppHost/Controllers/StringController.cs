@@ -39,7 +39,7 @@ public class StringController(
 
 			if (!string.IsNullOrWhiteSpace(redisValue))
 			{
-				weatherForecasts = JsonSerializer.Deserialize<IEnumerable<WeatherForecast>>(redisValue!)!;
+				weatherForecasts = JsonSerializer.Deserialize<IEnumerable<WeatherForecast>>((string)redisValue!)!;
 			}
 		}
 

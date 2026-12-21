@@ -48,7 +48,7 @@ public class HashController(
 				continue;
 			}
 
-			yield return JsonSerializer.Deserialize<WeatherForecast>(entry.Value!)!;
+			yield return JsonSerializer.Deserialize<WeatherForecast>((string)entry.Value!)!;
 		}
 	}
 }

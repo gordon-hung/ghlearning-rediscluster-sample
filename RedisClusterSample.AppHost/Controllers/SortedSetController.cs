@@ -51,7 +51,7 @@ public class SortedSetController(
 				continue;
 			}
 
-			weatherForecasts = weatherForecasts.Append(JsonSerializer.Deserialize<WeatherForecast>(redisValue!)!);
+			weatherForecasts = weatherForecasts.Append(JsonSerializer.Deserialize<WeatherForecast>((string)redisValue!)!);
 
 		}
 

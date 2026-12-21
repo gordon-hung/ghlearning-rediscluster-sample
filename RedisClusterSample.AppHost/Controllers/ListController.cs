@@ -42,7 +42,7 @@ public class ListController(
 
 		foreach (var entry in await database.ListRangeAsync(key).ConfigureAwait(false))
 		{
-			yield return JsonSerializer.Deserialize<WeatherForecast>(entry!)!;
+			yield return JsonSerializer.Deserialize<WeatherForecast>((string)entry!)!;
 		}
 	}
 }
