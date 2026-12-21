@@ -46,3 +46,4 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 - StackExchange.Redis 3.x adds implicit conversions from `RedisValue` to spans, so `JsonSerializer.Deserialize` needs an explicit `(string)` cast.
 - `RedisConnectionFactory` is `internal`; the test project sees it through `InternalsVisibleTo`.
 - The password in `appsettings.json` and `docker-compose.yml` is for the local Docker cluster only.
+- `docker-compose.yml` uses `bitnamilegacy/redis-cluster:7.4`; `bitnami/redis-cluster` tags are no longer published on Docker Hub.

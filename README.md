@@ -10,7 +10,7 @@ An ASP.NET Core Web API that uses a **Redis Cluster** through [StackExchange.Red
 
 - .NET 11 / ASP.NET Core Web API
 - StackExchange.Redis (`IDatabase`)
-- Redis Cluster 7.4 (six nodes, Docker Compose)
+- Redis Cluster 7.4 (six nodes, Docker Compose, `bitnamilegacy/redis-cluster` image: Bitnami moved its free images out of `bitnami/*` in 2025)
 - Swagger UI (Swashbuckle) and HTTP logging
 - xUnit and NSubstitute
 
@@ -40,7 +40,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and Docker.
 Start the six-node Redis Cluster (ports 7000-7005, password `1qaz2wsx` for local use only):
 
 ```sh
-docker compose up -d --build
+docker compose up -d
 ```
 
 ![Redis Cluster containers](Images/Docker.png)

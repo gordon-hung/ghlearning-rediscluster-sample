@@ -10,7 +10,7 @@
 
 - .NET 11 / ASP.NET Core Web API
 - StackExchange.Redis（`IDatabase`）
-- Redis Cluster 7.4（六個節點，Docker Compose）
+- Redis Cluster 7.4（六個節點，Docker Compose，使用 `bitnamilegacy/redis-cluster` 映像：Bitnami 已於 2025 年將免費映像移出 `bitnami/*`）
 - Swagger UI（Swashbuckle）與 HTTP logging
 - xUnit 與 NSubstitute
 
@@ -40,7 +40,7 @@
 啟動六個節點的 Redis Cluster（連接埠 7000-7005，密碼 `1qaz2wsx` 僅供本機使用）：
 
 ```sh
-docker compose up -d --build
+docker compose up -d
 ```
 
 ![Redis Cluster 容器](Images/Docker.png)
